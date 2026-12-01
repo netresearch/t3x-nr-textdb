@@ -28,6 +28,8 @@ use TYPO3\CMS\Extbase\Persistence\QueryResultInterface;
  * @author  Rico Sonntag <rico.sonntag@netresearch.de>
  * @license Netresearch https://www.netresearch.de
  * @link    https://www.netresearch.de
+ *
+ * @extends AbstractRepository<Translation>
  */
 class TranslationRepository extends AbstractRepository
 {
@@ -50,7 +52,7 @@ class TranslationRepository extends AbstractRepository
      * @param int[] $originals
      * @param int   $languageUid
      *
-     * @return QueryResultInterface
+     * @return QueryResultInterface<Translation>
      *
      * @throws InvalidQueryException
      */
@@ -110,7 +112,7 @@ class TranslationRepository extends AbstractRepository
      * @param string|null $value       Value to search for
      * @param int         $languageId  Language ID
      *
-     * @return QueryResultInterface
+     * @return QueryResultInterface<Translation>
      *
      * @throws InvalidQueryException
      */

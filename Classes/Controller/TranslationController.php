@@ -814,11 +814,11 @@ class TranslationController extends ActionController
     /**
      * Write the translation file for export and returns the uid of entries written to file.
      *
-     * @param SiteLanguage         $language
-     * @param QueryResultInterface $translations
-     * @param string               $exportDir
-     * @param string               $filename
-     * @param bool                 $enableTargetMarker
+     * @param SiteLanguage                      $language
+     * @param QueryResultInterface<Translation> $translations
+     * @param string                            $exportDir
+     * @param string                            $filename
+     * @param bool                              $enableTargetMarker
      *
      * @return int[]
      */
@@ -972,8 +972,8 @@ class TranslationController extends ActionController
      * - pagination disabled
      * - itemsPerPage = 15
      *
-     * @param QueryResultInterface    $items
-     * @param array<string, int|bool> $settings
+     * @param QueryResultInterface<Translation> $items
+     * @param array<string, int|bool>           $settings
      *
      * @return array{}|array{paginator: QueryResultPaginator, pagination: SimplePagination}
      */

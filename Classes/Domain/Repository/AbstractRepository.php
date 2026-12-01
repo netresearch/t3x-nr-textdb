@@ -14,6 +14,7 @@ namespace Netresearch\NrTextdb\Domain\Repository;
 use Exception;
 use TYPO3\CMS\Core\Configuration\ExtensionConfiguration;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
+use TYPO3\CMS\Extbase\DomainObject\DomainObjectInterface;
 use TYPO3\CMS\Extbase\Persistence\Repository;
 
 /**
@@ -23,8 +24,12 @@ use TYPO3\CMS\Extbase\Persistence\Repository;
  * @author  Rico Sonntag <rico.sonntag@netresearch.de>
  * @license Netresearch https://www.netresearch.de
  * @link    https://www.netresearch.de
+ *
+ * @template T of DomainObjectInterface
+ *
+ * @extends  Repository<T>
  */
-class AbstractRepository extends Repository
+abstract class AbstractRepository extends Repository
 {
     /**
      * @var bool
