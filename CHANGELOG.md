@@ -1,3 +1,13 @@
+# 0.6.1
+
+## BUGFIX
+
+- Do not instantiate classes from the stored module data 8095e16
+
+## MISC
+
+- Add the release workflow for the 0.x line ad798d0
+
 # 0.6.0
 
 ## MISC
