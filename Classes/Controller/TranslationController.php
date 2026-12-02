@@ -528,16 +528,30 @@ class TranslationController extends ActionController
     /**
      * Get module config from user data
      *
+     * The stored value is written by the backend user itself through the
+     * usersettings endpoint of the core, so it is not trusted. No class is
+     * instantiated from it, and anything that is not an array counts as no
+     * stored config.
+     *
      * @return array
      */
     protected function getConfigFromBeUserData(): array
     {
         $serializedConfig = $GLOBALS['BE_USER']->getModuleData(static::class);
-        $config = array();
+        $config = null;
         if (is_string($serializedConfig) && !empty($serializedConfig)) {
-            $config = @unserialize($serializedConfig);
+            $config = unserialize($serializedConfig, ['allowed_classes' => false]);
         }
-        return $config;
+        if (!is_array($config)) {
+            $config = [];
+        }
+
+        return [
+            'component'   => $config['component'] ?? null,
+            'type'        => $config['type'] ?? null,
+            'placeholder' => $config['placeholder'] ?? null,
+            'value'       => $config['value'] ?? null,
+        ];
     }
 
     /**
