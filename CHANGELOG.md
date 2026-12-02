@@ -1,3 +1,22 @@
+# 1.1.2
+
+## BUGFIX
+
+- d92d878 fix: scope import command to the requested extension key
+
+## MISC
+
+- ec17e0c Use the shared release workflow on the TYPO3 11 line
+- 3999a60 Make the repository base class abstract and type its generics
+- 761425f OPSFX-375: Allow PHP 8.2 and 8.3
+- 9bdc429 GH-134: Guard the pagination arguments of the list view
+- 056d6b9 GH-134: Normalize the filter config of the module
+
+## Contributors
+
+- Rico Sonntag
+- Tobias Hein
+
 # 1.1.1
 
 ## TASK
