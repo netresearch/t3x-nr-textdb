@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: GPL-3.0-or-later
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -79,7 +79,7 @@ and the backend module and the CLI command show the error.
 backend request within PHP's default time limit, with about 5 seconds to
 spare; the time limits of the web server remain.
 
-**GitHub Issue:** `#30 <https://github.com/netresearch/t3x-nr-textdb/issues/30>`_
+**GitHub Issue:** `#30 <https://github.com/lufox-digital/t3x-nr-textdb/issues/30>`_
 
 Language Fallback
 -----------------
@@ -91,7 +91,7 @@ rendered the bare key instead of a value from another language.
 site language and then the default language. See
 :ref:`dev-viewhelpers-fallback` for the lookup order.
 
-**GitHub Issue:** `#32 <https://github.com/netresearch/t3x-nr-textdb/issues/32>`_
+**GitHub Issue:** `#32 <https://github.com/lufox-digital/t3x-nr-textdb/issues/32>`_
 
 .. _compatibility-issues:
 
@@ -108,7 +108,7 @@ If you experience issues, please:
 1. Disable other extensions temporarily
 2. Test TextDB functionality
 3. Re-enable extensions one by one
-4. Report findings to: https://github.com/netresearch/t3x-nr-textdb/issues
+4. Report findings to: https://github.com/lufox-digital/t3x-nr-textdb/issues
 
 Database Engines
 ----------------
@@ -296,7 +296,7 @@ If you encounter issues not listed here:
 
 1. **Check existing issues:**
    
-   https://github.com/netresearch/t3x-nr-textdb/issues
+   https://github.com/lufox-digital/t3x-nr-textdb/issues
 
 2. **Gather information:**
 
@@ -340,7 +340,7 @@ If you encounter issues not listed here:
 
 4. **Submit issue:**
    
-   https://github.com/netresearch/t3x-nr-textdb/issues/new
+   https://github.com/lufox-digital/t3x-nr-textdb/issues/new
 
 .. _getting-help:
 
@@ -350,16 +350,16 @@ Getting Help
 Community Support
 -----------------
 
-* **GitHub Discussions:** https://github.com/netresearch/t3x-nr-textdb/discussions
-* **Issue Tracker:** https://github.com/netresearch/t3x-nr-textdb/issues
+* **GitHub Discussions:** https://github.com/lufox-digital/t3x-nr-textdb/discussions
+* **Issue Tracker:** https://github.com/lufox-digital/t3x-nr-textdb/issues
 
 Professional Support
 --------------------
 
 For commercial support and custom development:
 
-* **Company:** Netresearch DTT GmbH
-* **Website:** https://www.netresearch.de/
+* **Company:** Lufox Digital GmbH
+* **Website:** https://www.lufox.de/
 * **Email:** Contact via GitHub issues
 
 .. _future-improvements:
@@ -368,4 +368,4 @@ Planned Improvements
 ====================
 
 Open feature requests and their status are tracked in the
-`issue tracker <https://github.com/netresearch/t3x-nr-textdb/issues>`__.
+`issue tracker <https://github.com/lufox-digital/t3x-nr-textdb/issues>`__.

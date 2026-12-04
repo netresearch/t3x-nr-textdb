@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-textdb.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -206,7 +206,7 @@ final class BackendIconFilesTest extends UnitTestCase
         self::assertSame(
             [
                 ['svg', 0, ['viewBox' => self::geometry(self::ICON_VIEWBOX)], ''],
-                ['title', 1, [], 'TextDB - Netresearch DTT GmbH'],
+                ['title', 1, [], 'TextDB - Lufox Digital GmbH'],
                 ['path', 1, ['d' => self::geometry(self::TILE_PATH), 'fill' => self::BRAND_TEAL], ''],
                 ['path', 1, ['d' => self::geometry(self::TRANSLATE_SOURCE_PATH), 'fill' => '#FFFFFF'], ''],
                 ['path', 1, ['d' => self::geometry(self::TRANSLATE_TARGET_PATH), 'fill' => '#FFFFFF', 'fill-rule' => 'evenodd'], ''],

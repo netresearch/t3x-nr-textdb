@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <guides
     xmlns="https://www.phpdoc.org/guides"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -12,22 +12,22 @@
     <project title="TextDB"
              version="4.2"
              release="4.2.0"
-             copyright="since 2024 by Netresearch DTT GmbH"/>
+             copyright="since 2024 by Lufox Digital GmbH"/>
 
     <extension class="\T3Docs\Typo3DocsTheme\DependencyInjection\Typo3DocsThemeExtension"
                edit-on-github="netresearch/t3x-nr-textdb"
                edit-on-github-branch="main"
                edit-on-github-directory="Documentation"
-               project-home="https://github.com/netresearch/t3x-nr-textdb"
-               project-contact="https://github.com/netresearch/t3x-nr-textdb/discussions"
-               project-repository="https://github.com/netresearch/t3x-nr-textdb"
-               project-issues="https://github.com/netresearch/t3x-nr-textdb/issues"
-               report-issue="https://github.com/netresearch/t3x-nr-textdb/issues"
+               project-home="https://github.com/lufox-digital/t3x-nr-textdb"
+               project-contact="https://github.com/lufox-digital/t3x-nr-textdb/discussions"
+               project-repository="https://github.com/lufox-digital/t3x-nr-textdb"
+               project-issues="https://github.com/lufox-digital/t3x-nr-textdb/issues"
+               report-issue="https://github.com/lufox-digital/t3x-nr-textdb/issues"
     />
 
     <!-- Localization Integration -->
     <!-- Extension translations managed through TYPO3 Crowdin: https://crowdin.com/project/typo3-cms -->
-    <!-- Contributing Guide: https://github.com/netresearch/t3x-nr-textdb/blob/main/CONTRIBUTING.md -->
+    <!-- Contributing Guide: https://github.com/lufox-digital/t3x-nr-textdb/blob/main/CONTRIBUTING.md -->
 
     <!-- Cross-Documentation References (Intersphinx Mappings) -->
     <inventory id="h2document" url="https://docs.typo3.org/h2document/draft/"/>
