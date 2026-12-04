@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: GPL-3.0-or-later
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -38,7 +38,7 @@ TextDB
 
 **Manage TYPO3 translations directly in the backend – no more digging through language files**
 
-The Netresearch TextDB extension transforms how you manage **frontend system strings**
+The Lufox TextDB extension transforms how you manage **frontend system strings**
 (form labels, buttons, error or system messages, navigation) by providing a database-backed
 translation system accessible through the TYPO3 backend. Instead of editing scattered
 `.xlf` files and deploying changes, editors and translators can manage translations

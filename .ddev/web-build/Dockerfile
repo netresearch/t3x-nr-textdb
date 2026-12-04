@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 ARG BASE_IMAGE
 FROM $BASE_IMAGE
 
 ENV EXTENSION_KEY "nr_textdb"
 ENV DDEV_SITENAME "nr-textdb"
-ENV GITHUB_URL "https://github.com/netresearch/t3x-nr-textdb"
+ENV GITHUB_URL "https://github.com/lufox-digital/t3x-nr-textdb"
 
 # Remove default Apache index.html and create PHP-based landing page
 RUN rm -f /var/www/html/index.html
@@ -20,7 +20,7 @@ $gitBranch = $gitInfo['branch'] ?? 'unknown';
 $gitCommit = $gitInfo['commit'] ?? 'unknown';
 $prNumber = isset($gitInfo['pr']) && $gitInfo['pr'] !== 'unknown' ? $gitInfo['pr'] : null;
 
-$githubUrl = 'https://github.com/netresearch/t3x-nr-textdb';
+$githubUrl = 'https://github.com/lufox-digital/t3x-nr-textdb';
 $branchUrl = $githubUrl && $gitBranch !== 'unknown' ? $githubUrl . '/tree/' . urlencode($gitBranch) : null;
 $prUrl = $githubUrl && $prNumber ? $githubUrl . '/pull/' . $prNumber : null;
 ?>

@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: GPL-3.0-or-later
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -169,7 +169,7 @@ To add a new language:
 3. Update ``crowdin.yml`` with new language patterns
 4. Submit to Crowdin for community translation
 
-See `CONTRIBUTING.md <https://github.com/netresearch/t3x-nr-textdb/blob/main/CONTRIBUTING.md#how-to-contribute-translations>`_ for detailed translation contribution guidelines.
+See `CONTRIBUTING.md <https://github.com/lufox-digital/t3x-nr-textdb/blob/main/CONTRIBUTING.md#how-to-contribute-translations>`_ for detailed translation contribution guidelines.
 
 .. _dev-viewhelpers:
 
@@ -1247,7 +1247,7 @@ Translation Not Found
 Resources
 =========
 
-* **GitHub Repository:** https://github.com/netresearch/t3x-nr-textdb
+* **GitHub Repository:** https://github.com/lufox-digital/t3x-nr-textdb
 * **TYPO3 Extension Repository:** https://extensions.typo3.org/extension/nr_textdb
 * **TYPO3 Core API:** https://docs.typo3.org/m/typo3/reference-coreapi/
 * **Extbase Documentation:** https://docs.typo3.org/m/typo3/book-extbasefluid/

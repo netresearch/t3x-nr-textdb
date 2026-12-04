@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security assurance
 
 This document states what users of `nr_textdb` can and cannot expect in terms of security, the threat model and trust boundaries of the extension, and how it counters common weaknesses. Every statement refers to the code at the commit that contains this file. Vulnerabilities are reported as described in [SECURITY.md](../SECURITY.md).
@@ -75,4 +75,4 @@ What you cannot expect:
 
 ## Verification
 
-The checks listed in [CONTRIBUTING.md](../CONTRIBUTING.md#governance-and-policies) run on every pull request: PHPStan at level 10, Opengrep, CodeQL for the JavaScript and the workflows, Composer Audit, Dependency Review, Betterleaks, and the unit and functional test suites. Findings are handled as described in the organisation's [policy for dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings).
+The checks listed in [CONTRIBUTING.md](../CONTRIBUTING.md#governance-and-policies) run on every pull request: PHPStan at level 10, Opengrep, CodeQL for the JavaScript and the workflows, Composer Audit, Dependency Review, Betterleaks, and the unit and functional test suites. Findings are handled as described in the organisation's [policy for dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings).

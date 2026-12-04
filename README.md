@@ -1,14 +1,14 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # TextDB for TYPO3
 
 > **Manage TYPO3 translations directly in the backend – no more digging through language files**
 
-[![Latest version](https://img.shields.io/github/v/release/netresearch/t3x-nr-textdb?sort=semver)](https://github.com/netresearch/t3x-nr-textdb/releases/latest)
+[![Latest version](https://img.shields.io/github/v/release/lufox-digital/t3x-nr-textdb?sort=semver)](https://github.com/lufox-digital/t3x-nr-textdb/releases/latest)
 [![TYPO3 14](https://img.shields.io/badge/TYPO3-14.3-orange.svg)](https://get.typo3.org/version/14)
 [![PHP 8.2+](https://img.shields.io/badge/PHP-8.2%2B-blue.svg)](https://www.php.net/)
-[![License](https://img.shields.io/github/license/netresearch/t3x-nr-textdb)](https://github.com/netresearch/t3x-nr-textdb/blob/main/LICENSE)
-[![CI](https://github.com/netresearch/t3x-nr-textdb/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/t3x-nr-textdb/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/lufox-digital/t3x-nr-textdb)](https://github.com/lufox-digital/t3x-nr-textdb/blob/main/LICENSE)
+[![CI](https://github.com/lufox-digital/t3x-nr-textdb/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/t3x-nr-textdb/actions/workflows/ci.yml)
 
 ---
 
@@ -619,9 +619,9 @@ This project is licensed under the **GPL-3.0-or-later** License - see the [LICEN
 
 ---
 
-## 🏢 About Netresearch
+## 🏢 About Lufox
 
-Developed and maintained by [Netresearch DTT GmbH](https://www.netresearch.de/)
+Developed and maintained by [Lufox Digital GmbH](https://www.lufox.de/)
 
 **Authors:**
 - Thomas Schöne
@@ -633,16 +633,16 @@ Developed and maintained by [Netresearch DTT GmbH](https://www.netresearch.de/)
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/netresearch/t3x-nr-textdb/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/netresearch/t3x-nr-textdb/discussions)
+- **Issues**: [GitHub Issues](https://github.com/lufox-digital/t3x-nr-textdb/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/lufox-digital/t3x-nr-textdb/discussions)
 - **TYPO3 Extension Repository**: [TER](https://extensions.typo3.org/extension/nr_textdb)
-- **Company Website**: [netresearch.de](https://www.netresearch.de/)
+- **Company Website**: [lufox.de](https://www.lufox.de/)
 
 ---
 
 ## 🔗 Related Extensions
 
-- **[nr-sync](https://github.com/netresearch/nr-sync)**: Synchronize TextDB translations across TYPO3 instances
+- **[nr-sync](https://github.com/lufox-digital/nr-sync)**: Synchronize TextDB translations across TYPO3 instances
 
 ---
 

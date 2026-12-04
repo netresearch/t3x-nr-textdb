@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: GPL-3.0-or-later
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -14,7 +14,7 @@ Introduction
 What does it do?
 ================
 
-The **Netresearch TextDB** extension provides a translation database system for TYPO3
+The **Lufox TextDB** extension provides a translation database system for TYPO3
 that allows backend users to manage and edit translations directly in the
 TYPO3 backend interface. This eliminates the need to edit XLIFF language files
 manually and provides a centralized translation management system.
@@ -100,7 +100,7 @@ placeholder, and value. Pagination is built in for large datasets.
 .. code-block:: none
 
    ┌─────────────────────────────────────────────────────────────┐
-   │  Netresearch TextDB                          [List] [Import]│
+   │  Lufox TextDB                                [List] [Import]│
    ├─────────────────────────────────────────────────────────────┤
    │  Component: [All        ▼]  Type: [All    ▼]               │
    │  Placeholder: [________]    Value: [________]  [🔍 Search] │
@@ -366,21 +366,21 @@ Support
 
 For issues, feature requests, or contributions:
 
-* **GitHub Repository**: https://github.com/netresearch/t3x-nr-textdb
-* **Issue Tracker**: https://github.com/netresearch/t3x-nr-textdb/issues
+* **GitHub Repository**: https://github.com/lufox-digital/t3x-nr-textdb
+* **Issue Tracker**: https://github.com/lufox-digital/t3x-nr-textdb/issues
 
 .. _credits:
 
 Credits
 =======
 
-This extension is developed and maintained by **Netresearch DTT GmbH**.
+This extension is developed and maintained by **Lufox Digital GmbH**.
 
 :Authors:
    Thomas Schöne, Axel Seemann, Tobias Hein, Rico Sonntag
 
 :Company:
-   Netresearch DTT GmbH
+   Lufox Digital GmbH
 
 :Website:
-   https://www.netresearch.de/
+   https://www.lufox.de/

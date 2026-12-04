@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-textdb.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -38,10 +38,10 @@ use function count;
 /**
  * The import service.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license GPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 final readonly class ImportService
 {
@@ -532,9 +532,9 @@ final readonly class ImportService
             }
 
             // TODO Add option to overwrite auto created records
-            // @see https://github.com/netresearch/t3x-nr-textdb/issues/28
+            // @see https://github.com/lufox-digital/t3x-nr-textdb/issues/28
             // TODO Add parent record if not present, if option "overwrite auto created" is true
-            // @see https://github.com/netresearch/t3x-nr-textdb/issues/29
+            // @see https://github.com/lufox-digital/t3x-nr-textdb/issues/29
 
             if ($translation instanceof Translation) {
                 $translation->setValue($value);
