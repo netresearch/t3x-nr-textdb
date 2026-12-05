@@ -22,7 +22,7 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
 /**
  * Test case.
  *
- * @author Thomas Schöne <thomas.schoene@netresearch.de>
+ * @author Thomas Schöne <thomas.schoene@lufox.de>
  */
 #[CoversClass(Type::class)]
 final class TypeTest extends UnitTestCase
